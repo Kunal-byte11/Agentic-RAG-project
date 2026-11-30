@@ -6,7 +6,7 @@ set -euo pipefail
 # CONFIG
 # ----------------------------
 
-REPO="sourangshupal/Agentic-RAG-project"
+REPO="Kunal-byte11/Agentic-RAG-project"
 ENV_FILE=".env"
 
 # ----------------------------

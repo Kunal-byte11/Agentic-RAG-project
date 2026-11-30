@@ -44,7 +44,7 @@ uv --version
 ### Step 2 — Clone the Repository
 
 ```bash
-git clone https://github.com/sourangshupal/Agentic-RAG-project
+git clone https://github.com/Kunal-byte11/Agentic-RAG-project
 cd Agentic-RAG-project
 git checkout develop
 ```

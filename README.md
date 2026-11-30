@@ -167,7 +167,7 @@ guardrail_node       → blocks out-of-domain queries before retrieval
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/sourangshupal/Agentic-RAG-project
+git clone https://github.com/Kunal-byte11/Agentic-RAG-project
 cd Agentic-RAG-project
 git checkout develop
 
@@ -649,5 +649,5 @@ MIT License — see [LICENSE](LICENSE) file for details.
 ---
 
 <div align="center">
-  <p>Built by <a href="https://github.com/sourangshupal">Sourangshu Pal</a></p>
+  <p>Maintained by <a href="https://github.com/Kunal-byte11">Kunal Dubey</a> (forked from <a href="https://github.com/sourangshupal/Agentic-RAG-project">Sourangshu Pal</a>)</p>
 </div>
